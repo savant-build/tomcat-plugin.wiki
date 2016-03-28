@@ -1,5 +1,5 @@
 ### Main Docs
 
 * [[Home]]
-* [JavaDoc](https://inversoft.github.io/savant-tomcat-plugin/index.html)
+* [JavaDoc](http://www.inversoft.org/savant-tomcat-plugin/)
 * [Main Savant Build Docs](https://github.com/inversoft/savant-core/wiki)
