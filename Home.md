@@ -2,9 +2,7 @@
 
 The Tomcat plugin allows you to setup Tomcat to run your project's web application. This project has a number of settings that control its behavior, but nothing is required and if your project conforms to the standard layout, this plugin will work out of the box.
 
-**LATEST VERSION: 0.4.4**
-
-**NOTE:** _The 0.4.4 version of this plugin is only compatible with Savant version 0.4.0 or higher. If you are running Savant version 0.2.x, use a 0.2.x version of this plugin. If you are running Savant version 0.3.x, use a 0.3.x version of this plugin.
+**LATEST VERSION: 1.0.0**
 
 
 ## Loading the Plugin
@@ -12,7 +10,7 @@ The Tomcat plugin allows you to setup Tomcat to run your project's web applicati
 Here is how you load this plugin:
 
 ```groovy
-tomcat = loadPlugin(id: "org.savantbuild.plugin:tomcat:0.4.4")
+tomcat = loadPlugin(id: "org.savantbuild.plugin:tomcat:1.0.0")
 ```
 
 ## Layout
